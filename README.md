@@ -72,7 +72,7 @@ UCLouvain (Universite catholique de Louvain) is Belgium's largest French-speakin
 
 Everything profiled for UCLouvain is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/uclouvain/](https://apis.io/providers/uclouvain/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (54)
 
 - [Open Data @ UCLouvain -- Dataverse deployment (Native + Search API)](https://apis.io/apis/uclouvain/dataverse-native-api/) — Open Data @ UCLouvain is the institution's research-data repository, running Dataverse 6.8 on UCLouvain infrastructure at dataverse.uclouvain.be and minting…
 - [Open Data @ UCLouvain Dataverse OAI-PMH](https://apis.io/apis/uclouvain/dataverse-oai/) — OAI-PMH 2.0 metadata-harvesting endpoint for the UCLouvain research-data repository. Identify returns repositoryName "Open Data @ UCLouvain Dataverse OAI…
@@ -92,10 +92,52 @@ Everything profiled for UCLouvain is published on APIs.io rather than in this re
 - [UCLouvain Studies API](https://apis.io/apis/uclouvain/uclouvain-studies-api/) — The Studies API from UCLouvain — 34 operation(s) for studies.
 - [UCLouvain System API](https://apis.io/apis/uclouvain/uclouvain-system-api/) — The System API from UCLouvain — 33 operation(s) for system.
 - [UCLouvain Tracking changes API](https://apis.io/apis/uclouvain/uclouvain-tracking-changes-api/) — The Tracking changes API from UCLouvain — 2 operation(s) for tracking changes.
+- [UCLouvain Access API](https://apis.io/apis/uclouvain/uclouvain-access-api/) — The Access API from UCLouvain, for access.
+- [UCLouvain Add Files To Dataset API](https://apis.io/apis/uclouvain/uclouvain-addfilestodataset-api/) — Uploads a set of files to a dataset
+- [UCLouvain Add File To Dataset API](https://apis.io/apis/uclouvain/uclouvain-addfiletodataset-api/) — Uploads a file for a dataset
+- [UCLouvain Add Globus Files To Dataset API](https://apis.io/apis/uclouvain/uclouvain-addglobusfilestodataset-api/) — Uploads a Globus file for a dataset
+- [UCLouvain Admin API](https://apis.io/apis/uclouvain/uclouvain-admin-api/) — The Admin API from UCLouvain, for admin.
+- [UCLouvain Batch API](https://apis.io/apis/uclouvain/uclouvain-batch-api/) — The Batch API from UCLouvain, for batch.
+- [UCLouvain Builtin Users API](https://apis.io/apis/uclouvain/uclouvain-builtin-users-api/) — The Builtin Users API from UCLouvain, for builtin users.
+- [UCLouvain Datasetfields API](https://apis.io/apis/uclouvain/uclouvain-datasetfields-api/) — The Datasetfields API from UCLouvain, for datasetfields.
+- [UCLouvain Datasets API](https://apis.io/apis/uclouvain/uclouvain-datasets-api/) — The Datasets API from UCLouvain, for datasets.
+- [UCLouvain Datatags API](https://apis.io/apis/uclouvain/uclouvain-datatags-api/) — The Datatags API from UCLouvain, for datatags.
+- [UCLouvain Dataverse Featured Items API](https://apis.io/apis/uclouvain/uclouvain-dataversefeatureditems-api/) — The DataverseFeaturedItems API from UCLouvain, for dataversefeatureditems.
+- [UCLouvain Dataverses API](https://apis.io/apis/uclouvain/uclouvain-dataverses-api/) — The Dataverses API from UCLouvain, for dataverses.
+- [UCLouvain Edit API](https://apis.io/apis/uclouvain/uclouvain-edit-api/) — The Edit API from UCLouvain, for edit.
+- [UCLouvain Files API](https://apis.io/apis/uclouvain/uclouvain-files-api/) — The Files API from UCLouvain, for files.
+- [UCLouvain Harvest API](https://apis.io/apis/uclouvain/uclouvain-harvest-api/) — The Harvest API from UCLouvain, for harvest.
+- [UCLouvain Inbox API](https://apis.io/apis/uclouvain/uclouvain-inbox-api/) — The Inbox API from UCLouvain, for inbox.
+- [UCLouvain Info API](https://apis.io/apis/uclouvain/uclouvain-info-api/) — The Info API from UCLouvain, for info.
+- [UCLouvain Ingest API](https://apis.io/apis/uclouvain/uclouvain-ingest-api/) — The Ingest API from UCLouvain, for ingest.
+- [UCLouvain Licenses API](https://apis.io/apis/uclouvain/uclouvain-licenses-api/) — The Licenses API from UCLouvain, for licenses.
+- [UCLouvain Localcontexts API](https://apis.io/apis/uclouvain/uclouvain-localcontexts-api/) — The Localcontexts API from UCLouvain, for localcontexts.
+- [UCLouvain Logout API](https://apis.io/apis/uclouvain/uclouvain-logout-api/) — The Logout API from UCLouvain, for logout.
+- [UCLouvain Mail API](https://apis.io/apis/uclouvain/uclouvain-mail-api/) — The Mail API from UCLouvain, for mail.
+- [UCLouvain Meta API](https://apis.io/apis/uclouvain/uclouvain-meta-api/) — The Meta API from UCLouvain, for meta.
+- [UCLouvain Metadatablocks API](https://apis.io/apis/uclouvain/uclouvain-metadatablocks-api/) — The Metadatablocks API from UCLouvain, for metadatablocks.
+- [UCLouvain Mydata API](https://apis.io/apis/uclouvain/uclouvain-mydata-api/) — The Mydata API from UCLouvain, for mydata.
+- [UCLouvain Notifications API](https://apis.io/apis/uclouvain/uclouvain-notifications-api/) — The Notifications API from UCLouvain, for notifications.
+- [UCLouvain Pids API](https://apis.io/apis/uclouvain/uclouvain-pids-api/) — The Pids API from UCLouvain, for pids.
+- [UCLouvain Replace Files In Dataset API](https://apis.io/apis/uclouvain/uclouvain-replacefilesindataset-api/) — Replace a file to a dataset
+- [UCLouvain Roles API](https://apis.io/apis/uclouvain/uclouvain-roles-api/) — The Roles API from UCLouvain, for roles.
+- [UCLouvain Save Auxiliary File With Version API](https://apis.io/apis/uclouvain/uclouvain-saveauxiliaryfilewithversion-api/) — Save Auxiliary File With Version
+- [UCLouvain Search API](https://apis.io/apis/uclouvain/uclouvain-search-api/) — The Search API from UCLouvain, for search.
+- [UCLouvain Upload Dataset Logo API](https://apis.io/apis/uclouvain/uclouvain-uploaddatasetlogo-api/) — Uploads a logo for a dataset
+- [UCLouvain Users API](https://apis.io/apis/uclouvain/uclouvain-users-api/) — The Users API from UCLouvain, for users.
+- [UCLouvain Workflows API](https://apis.io/apis/uclouvain/uclouvain-workflows-api/) — The Workflows API from UCLouvain, for workflows.
+- [UCLouvain External Tools API](https://apis.io/apis/uclouvain/uclouvain-external-tools-api/) — The External Tools API from UCLouvain, for external tools.
+- [UCLouvain Send Feedback API](https://apis.io/apis/uclouvain/uclouvain-send-feedback-api/) — The Send Feedback API from UCLouvain, for send feedback.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [UCLouvain Agentic Access](https://apis.io/agentic-access/uclouvain/uclouvain-agentic-access/)
 
 #### Vocabulary (1)
 
@@ -107,32 +149,38 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Uclouvain Orthanc System Example](https://apis.io/examples/uclouvain/uclouvain-orthanc-system-example/)
+- [UCLouvain Orthanc System Example](https://apis.io/examples/uclouvain/uclouvain-orthanc-system-example/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [UCLouvain API Rules](https://apis.io/rules/uclouvain/uclouvain-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Uclouvain Domain Security](https://apis.io/security/uclouvain/uclouvain-domain-security/)
-- [Uclouvain Vulnerability Disclosure](https://apis.io/security/uclouvain/uclouvain-vulnerability-disclosure/)
+- [UCLouvain Domain Security](https://apis.io/security/uclouvain/uclouvain-domain-security/)
+- [UCLouvain Vulnerability Disclosure](https://apis.io/security/uclouvain/uclouvain-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Uclouvain Plans Pricing](https://apis.io/plans/uclouvain/uclouvain-plans-pricing/)
+- [UCLouvain Plans Pricing](https://apis.io/plans/uclouvain/uclouvain-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Uclouvain Rate Limits](https://apis.io/rate-limits/uclouvain/uclouvain-rate-limits/)
+- [UCLouvain Rate Limits](https://apis.io/rate-limits/uclouvain/uclouvain-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Uclouvain Finops](https://apis.io/finops/uclouvain/uclouvain-finops/)
+- [UCLouvain Finops](https://apis.io/finops/uclouvain/uclouvain-finops/)
 
 ## Where to find this API
 
@@ -141,23 +189,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://uclouvain.be/en)
 - [Documentation](https://orthanc.uclouvain.be/book/)
 - [API reference](https://orthanc.uclouvain.be/api/index.html)
+- [Support](https://uclouvain.be/en/support)
 - [Privacy policy](https://uclouvain.be/en/privacy)
 - [GitHub](https://github.com/uclouvain)
 
 ## API Evangelist rating
 
-**Kin Score 27.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 43.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 50.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 20.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,7 +217,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -180,6 +229,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.5** — Education & Research
 
