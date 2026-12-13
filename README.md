@@ -139,6 +139,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [UCLouvain Agentic Access](https://apis.io/agentic-access/uclouvain/uclouvain-agentic-access/)
 
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [BundleDownloadInstance](https://apis.io/schemas/uclouvain/uclouvain-bundle-download-instance/)
+- [DownloadInstance](https://apis.io/schemas/uclouvain/uclouvain-download-instance/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Uclouvain Context](https://apis.io/jsonld/uclouvain/uclouvain-context/)
+
 #### Vocabulary (1)
 
 The provider's domain terms, defined.
